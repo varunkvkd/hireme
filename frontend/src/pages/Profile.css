@@ -1,0 +1,290 @@
+.profile-page {
+  width: 100%;
+  max-width: 900px;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+
+  margin-bottom: 24px;
+  padding: 24px;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+
+  background: #ffffff;
+}
+
+.profile-photo-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+
+  flex-shrink: 0;
+}
+
+.profile-photo,
+.profile-photo-placeholder {
+  width: 100px;
+  height: 100px;
+
+  border-radius: 50%;
+}
+
+.profile-photo {
+  object-fit: cover;
+}
+
+.profile-photo-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #4f46e5;
+  color: #ffffff;
+
+  font-size: 36px;
+  font-weight: 600;
+}
+
+.photo-edit-btn {
+  padding: 5px 10px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+
+  background: #ffffff;
+  color: #4b5563;
+
+  font-size: 12px;
+  cursor: pointer;
+
+  transition:
+    border-color 0.2s,
+    color 0.2s;
+}
+
+.photo-edit-btn:hover {
+  border-color: #4f46e5;
+  color: #4f46e5;
+}
+
+.profile-identity {
+  min-width: 0;
+}
+
+.profile-identity h2 {
+  margin: 0;
+
+  color: #1f2937;
+
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.profile-email {
+  margin: 5px 0 10px;
+
+  color: #6b7280;
+
+  font-size: 14px;
+}
+
+.profile-view {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.profile-card {
+  border: 1px solid #e5e7eb !important;
+  border-radius: 12px !important;
+
+  box-shadow: none !important;
+}
+
+.profile-card .ant-card-head {
+  min-height: 50px;
+
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.profile-card .ant-card-head-title {
+  color: #374151;
+
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.profile-card .ant-card-body {
+  color: #4b5563;
+
+  font-size: 14px;
+}
+
+.empty-text {
+  margin: 0;
+
+  color: #9ca3af;
+
+  font-size: 13px;
+}
+
+.profile-location {
+  margin: 8px 0 0;
+
+  color: #6b7280;
+
+  font-size: 14px;
+}
+
+.profile-entry-text {
+  margin: 4px 0;
+
+  color: #4b5563;
+
+  font-size: 14px;
+}
+
+.view-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  margin-top: 12px;
+}
+
+.view-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  color: #4f46e5;
+
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.view-links a:hover {
+  color: #4338ca;
+  text-decoration: underline;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.resume-actions {
+  margin-top: 12px;
+}
+
+.edit-profile-button {
+  align-self: flex-start;
+
+  margin-top: 8px;
+}
+
+.profile-page .ant-form {
+  padding: 24px;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+
+  background: #ffffff;
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+}
+
+.skill-input-row {
+  display: flex;
+  gap: 8px;
+
+  margin-bottom: 12px;
+}
+
+.entry-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  margin-bottom: 10px;
+}
+
+.entry-row .ant-input {
+  flex: 1;
+  min-width: 150px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.profile-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 300px;
+}
+
+@media (max-width: 768px) {
+  .profile-page {
+    max-width: none;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .profile-header {
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding: 20px;
+  }
+
+  .profile-photo-wrapper {
+    align-self: center;
+  }
+
+  .profile-identity {
+    width: 100%;
+    text-align: center;
+  }
+
+  .profile-identity h2 {
+    font-size: 22px;
+  }
+
+  .skill-input-row {
+    flex-direction: column;
+  }
+
+  .entry-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .entry-row .ant-input {
+    width: 100% !important;
+    min-width: 0;
+  }
+
+  .form-actions {
+    justify-content: flex-start;
+  }
+}

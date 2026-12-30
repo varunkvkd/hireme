@@ -1,0 +1,290 @@
+.recruiter-dashboard {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.recruiter-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  padding: 28px 32px;
+
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, #1e1e2f, #2e2e4f);
+}
+
+.recruiter-banner h2 {
+  margin: 0 0 4px;
+
+  color: #ffffff;
+
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.recruiter-banner p {
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.75);
+
+  font-size: 14px;
+}
+
+.recruiter-jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 340px));
+  gap: 20px;
+}
+
+.recruiter-job-card {
+  height: 100%;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.recruiter-job-card:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.07);
+}
+
+.recruiter-job-card .ant-card-body {
+  display: flex;
+  flex-direction: column;
+
+  height: 100%;
+  padding: 20px;
+}
+
+.recruiter-job-card .ant-tag {
+  align-self: flex-start;
+  width: auto;
+}
+
+.recruiter-job-card h3 {
+  margin: 0 0 5px;
+
+  color: #1f2937;
+
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.recruiter-job-company {
+  margin: 0 0 5px;
+
+  color: #4f46e5;
+
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.recruiter-job-location {
+  margin: 0 0 12px;
+
+  color: #6b7280;
+
+  font-size: 13px;
+}
+
+.job-card-deadline {
+  margin: 12px 0 0;
+
+  color: #9ca3af;
+
+  font-size: 12px;
+}
+
+.job-card-footer {
+  margin-top: auto;
+  padding-top: 14px;
+
+  border-top: 1px solid #e5e7eb;
+}
+
+.recruiter-job-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.recruiter-loading,
+.recruiter-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 300px;
+}
+
+.applicants-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 180px;
+}
+
+.student-profile {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.student-profile-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.student-profile-image,
+.student-profile-placeholder {
+  width: 120px;
+  height: 120px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+}
+
+.student-profile-image {
+  object-fit: cover;
+}
+
+.student-profile-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #4f46e5;
+  color: #ffffff;
+
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.student-profile-identity {
+  min-width: 0;
+}
+
+.student-profile-identity h3 {
+  margin: 0 0 4px;
+
+  color: #1f2937;
+
+  font-size: 18px;
+}
+
+.student-profile-identity p {
+  margin: 0;
+
+  color: #6b7280;
+
+  font-size: 14px;
+}
+
+.student-profile-identity span {
+  display: block;
+
+  margin-top: 3px;
+
+  color: #6b7280;
+
+  font-size: 13px;
+}
+
+.student-profile-section strong {
+  color: #374151;
+
+  font-size: 14px;
+}
+
+.student-profile-section p {
+  margin: 4px 0 0;
+
+  color: #4b5563;
+
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.student-profile-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+
+  margin-top: 6px;
+}
+
+.student-profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.student-profile-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  color: #4f46e5;
+
+  text-decoration: none;
+}
+
+.student-profile-links a:hover {
+  color: #4338ca;
+  text-decoration: underline;
+}
+
+.recruiter-dashboard .ant-table-thead > tr > th {
+  background: #f9fafb;
+  color: #374151;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.recruiter-dashboard .ant-table-tbody > tr > td {
+  color: #4b5563;
+
+  font-size: 14px;
+}
+
+@media (max-width: 640px) {
+  .recruiter-banner {
+    padding: 20px;
+  }
+
+  .recruiter-banner h2 {
+    font-size: 20px;
+  }
+
+  .recruiter-jobs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .student-profile-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .student-profile-image,
+  .student-profile-placeholder {
+    width: 100px;
+    height: 100px;
+  }
+}
